@@ -1,0 +1,342 @@
+<html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios de Limpieza</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+.hero{
+    height:80vh;
+    background:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952') center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:40px;
+    background:rgba(0,0,0,0.5);
+    padding:20px;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#198754;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.services{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.testimonials{
+    background:#e9f2ff;
+}
+
+.testimonial{
+    margin:20px auto;
+    max-width:500px;
+    font-style:italic;
+}
+
+.contact form{
+    max-width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input, textarea{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+}
+.card{
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+@media (max-width:768px){
+    .services{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+.card img{
+    transition:0.3s;
+}
+
+.card:hover img{
+    transform:scale(1.05);
+}
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.card h4{
+    color:#198754;
+    margin:10px 0;
+}
+
+.card ul{
+    text-align:left;
+    font-size:14px;
+    margin-bottom:10px;
+    padding-left:15px;
+}
+.video{
+    text-align:center;
+}
+
+.video video{
+    width:80%;
+    max-width:500px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SERVICIOS DE LIMPIEZA PROFESIONAL</h1>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Dejamos tu hogar impecable</h2>
+        <a href="#contacto" class="btn">Cotizar ahora</a>
+    </div>
+</section>
+<section class="section">
+    <h2>Servicios</h2>
+    <div class="services">
+
+        <!-- 🏡 CASAS -->
+        <div class="card">
+            <img src="casa.jpg" alt="Limpieza de casas">
+            <h3>Limpieza de Casas</h3>
+            <p>Servicio completo para tu hogar.</p>
+            <h4>Desde $300 MXN</h4>
+            <ul>
+                <li>✔ Sala, cocina y baño</li>
+                <li>✔ Productos incluidos</li>
+                <li>✔ 2 a 4 horas</li>
+                <li>✔ Personal capacitado</li>
+            </ul>
+            <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20quiero%20limpieza%20de%20casa" class="btn">Contratar</a>
+        </div>
+
+        <!-- 🏢 OFICINAS -->
+        <div class="card">
+            <img src="oficina.jpg" alt="Oficinas">
+            <h3>Oficinas</h3>
+            <p>Mantén tu espacio impecable.</p>
+            <h4>Desde $500 MXN</h4>
+            <ul>
+                <li>✔ Escritorios y áreas comunes</li>
+                <li>✔ Desinfección básica</li>
+                <li>✔ Servicio rápido</li>
+                <li>✔ Ideal para negocios</li>
+            </ul>
+            <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20quiero%20limpieza%20de%20oficina" class="btn">Contratar</a>
+        </div>
+
+        <!-- 🧽 PROFUNDA -->
+        <div class="card">
+            <img src="profunda.jpg" alt="Limpieza profunda">
+            <h3>Limpieza Profunda</h3>
+            <p>Eliminamos suciedad difícil.</p>
+            <h4>Desde $800 MXN</h4>
+            <ul>
+                <li>✔ Baños y cocina a fondo</li>
+                <li>✔ Eliminación de grasa</li>
+                <li>✔ Detalles finos</li>
+                <li>✔ Ideal para mudanzas</li>
+            </ul>
+            <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20quiero%20limpieza%20profunda" class="btn">Contratar</a>
+        </div>
+
+        <!-- 🧴 DESINFECCIÓN -->
+        <div class="card">
+            <img src="altima.jpg" alt="Desinfección">
+            <h3>Desinfección</h3>
+            <p>Ambientes libres de bacterias.</p>
+            <h4>Desde $400 MXN</h4>
+            <ul>
+                <li>✔ Productos especializados</li>
+                <li>✔ Elimina virus y bacterias</li>
+                <li>✔ Seguro para tu familia</li>
+                <li>✔ Rápido y efectivo</li>
+            </ul>
+            <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20quiero%20desinfección" class="btn">Contratar</a>
+        </div>
+
+        <!-- 🛋️ SOFÁS -->
+        <div class="card">
+            <img src="sofa.jpg" alt="Sofás">
+            <h3>Limpieza de Sofás</h3>
+            <p>Eliminamos manchas y olores.</p>
+            <h4>Desde $250 MXN</h4>
+            <ul>
+                <li>✔ Limpieza profunda de tela</li>
+                <li>✔ Eliminación de olores</li>
+                <li>✔ Secado rápido</li>
+                <li>✔ Cuidado del material</li>
+            </ul>
+            <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20quiero%20limpieza%20de%20sofá" class="btn">Contratar</a>
+        </div>
+
+        <!-- 🪟 VIDRIOS -->
+        <div class="card">
+            <img src="vidrios.jpg" alt="Vidrios">
+            <h3>Limpieza de Vidrios</h3>
+            <p>Ventanas sin marcas.</p>
+            <h4>Desde $200 MXN</h4>
+            <ul>
+                <li>✔ Sin rayas ni manchas</li>
+                <li>✔ Interior y exterior</li>
+                <li>✔ Herramientas profesionales</li>
+                <li>✔ Resultado brillante</li>
+            </ul>
+            <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20quiero%20limpieza%20de%20vidrios" class="btn">Contratar</a>
+        </div>
+
+    </div>
+</section>
+</div>
+</section>
+    </div>
+</section>
+<section class="section video">
+    <h2>Conoce nuestro trabajo</h2>
+<video autoplay muted loop playsinline>
+    <source src="video.mp4" type="video/mp4">
+</video>
+     
+    </video>
+</section>
+<section class="section">
+    <h2>¿Por qué elegirnos?</h2>
+    <div class="services">
+        <div class="card"><h3>✔ Personal confiable</h3></div>
+        <div class="card"><h3>✔ Puntualidad garantizada</h3></div>
+        <div class="card"><h3>✔ Productos profesionales</h3></div>
+        <div class="card"><h3>✔ Atención rápida</h3></div>
+    </div>
+</section>
+<section class="section testimonials">
+    <h2>Opiniones</h2>
+    <p class="testimonial">"Excelente servicio, muy profesionales"</p>
+    <p class="testimonial">"Mi casa quedó como nueva"</p>
+</section>
+
+<section class="section contact" id="contacto">
+    <h2>Contacto</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="tel" placeholder="Teléfono" required>
+        <textarea placeholder="Mensaje"></textarea>
+        <button class="btn">Enviar</button>
+    </form>
+</section>
+<section class="section" style="background:#0d6efd; color:white;">
+    <h2>¿Listo para dejar tu espacio impecable?</h2>
+    <p>Contáctanos hoy mismo y agenda tu servicio</p>
+    <a href="https://wa.me/521XXXXXXXXXX" class="btn">Enviar WhatsApp</a>
+</section>
+<footer>
+    <p>© 2026 Servicios de Limpieza</p>
+</footer>
+
+<a href="https://wa.me/5210000000000" class="whatsapp">💬</a>
+
+</body>
+</html>
